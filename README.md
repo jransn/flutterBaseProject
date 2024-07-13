@@ -1,1 +1,1 @@
-FULL_PYTHOn_training
+GroupWebApp
