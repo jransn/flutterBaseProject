@@ -1,2 +1,0 @@
-CgMBpFx
-:cursing_face:
