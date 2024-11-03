@@ -1,2 +1,1 @@
-It is fun talking to you.
-:shit:
+Great interacting with you.
