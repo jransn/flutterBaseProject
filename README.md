@@ -1,3 +1,1 @@
-The
-Good to meet you!
-:wink:
+How do you do?
