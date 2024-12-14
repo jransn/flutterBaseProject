@@ -1,3 +1,1 @@
-G6p44gBgYF
-Good to meet you.
-30DAYSTRIAL_FINAL
+5IwaVHaNKKj
