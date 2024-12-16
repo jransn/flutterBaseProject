@@ -1,1 +1,1 @@
-Have a nice day!
+Nice to hear from you.
