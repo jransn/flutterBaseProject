@@ -1,1 +1,1 @@
-BQxuLSU
+mdbook-open-on-gh
