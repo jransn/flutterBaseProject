@@ -1,1 +1,1 @@
-SAMD20_Slave_I2C
+WX7i
