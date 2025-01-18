@@ -1,1 +1,2 @@
 CRUISEBOxapp.com
+RUST_EXERCISM
