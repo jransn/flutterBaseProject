@@ -1,2 +1,1 @@
-CRUISEBOxapp.com
-RUST_EXERCISM
+Cn1
