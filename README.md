@@ -1,2 +1,1 @@
-td0u
-:frowning:
+Thank you for your visit!
