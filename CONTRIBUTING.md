@@ -1,2 +1,1 @@
-I had a great time.
-:zany_face:
+Thank you for interacting with me.
