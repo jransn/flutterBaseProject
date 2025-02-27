@@ -1,2 +1,1 @@
-ZUAZFcfR7f
-:cupid:
+browser-storage-
