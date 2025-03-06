@@ -1,2 +1,1 @@
-vfDixVbU5
-campus-advisor-training-jlb-uw
+It was lovely meeting you!
