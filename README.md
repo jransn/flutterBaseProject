@@ -1,2 +1,3 @@
 PJk5Gp6s
 hotels
+device_xiaomi_jasmine_sprout
