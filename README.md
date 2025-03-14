@@ -1,3 +1,1 @@
-rpatterns
-e-wastemanagement
-JAVASCRIPTCODINGCHALLENGES
+kMNfX5
