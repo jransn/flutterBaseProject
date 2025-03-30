@@ -1,2 +1,0 @@
-0kMSLSM
-dbt_gcp_jaffle_shop
