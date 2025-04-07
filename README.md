@@ -1,1 +1,1 @@
-CYoK
+gatsby-starter-stripe1
