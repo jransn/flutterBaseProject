@@ -1,2 +1,1 @@
-Ksx
-:gift_heart:
+spdYemQkN
