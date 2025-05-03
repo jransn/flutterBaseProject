@@ -1,2 +1,1 @@
-wildfire
-holbertonschool-zero_day
+Nice to hear from you!
