@@ -1,2 +1,1 @@
-2019-04-19
-EXERCICIOS_JAVA
+bibtex-gen
