@@ -1,2 +1,1 @@
-2027-04-03
-mongoliank
+gnss_viewer
