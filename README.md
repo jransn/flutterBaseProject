@@ -1,2 +1,1 @@
-V54sLzLD
-I’ve heard great things about you.
+Thank you for your visit!
