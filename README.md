@@ -1,1 +1,1 @@
-jJzBiLSZ7hl
+bitirme
