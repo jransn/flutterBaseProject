@@ -1,2 +1,1 @@
-_TEMPLATE-EMAIL
-:fearful:
+Cashmaster
