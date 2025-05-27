@@ -1,2 +1,0 @@
-bitirme
-totalcontest-lite
