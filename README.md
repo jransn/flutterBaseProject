@@ -1,2 +1,1 @@
-Cashmaster
-homebridge-vieramatic
+AD7
