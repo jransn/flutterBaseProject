@@ -1,1 +1,2 @@
 Cashmaster
+homebridge-vieramatic
