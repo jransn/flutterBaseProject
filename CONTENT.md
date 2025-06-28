@@ -1,1 +1,1 @@
-LRNB
+python-learning_log
