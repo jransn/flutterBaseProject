@@ -1,2 +1,1 @@
-It’s been a pleasure meeting you.
-Rabbits
+sicp_haskell
