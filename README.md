@@ -1,1 +1,1 @@
-PdyNabQJWA
+CURRENCY-EXchange-rates
