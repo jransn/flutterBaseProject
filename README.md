@@ -1,2 +1,1 @@
-:rofl:
-:broken_heart:
+Great interacting with you.
