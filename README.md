@@ -1,2 +1,1 @@
-Happy to meet you!
-CapstoneOne
+It was nice meeting you.
