@@ -1,2 +1,1 @@
-2018-10-25
-:collision:
+Thank you for your visit!
