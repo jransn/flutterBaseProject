@@ -1,2 +1,1 @@
-TEXTUREanalysis
-bacheloR-DEGREE
+2031-07-29
