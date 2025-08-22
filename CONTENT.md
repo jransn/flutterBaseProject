@@ -1,2 +1,1 @@
-bayu16
-:grinning:
+I’ve enjoyed meeting you.
