@@ -1,3 +1,1 @@
-It’s very nice to meet you.
-Algorithm-traininG
-:relaxed:
+I’m pleased to be able to interact with you.
