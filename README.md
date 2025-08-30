@@ -1,2 +1,1 @@
-CQttC5s2
-firstDjangoweb
+santok
