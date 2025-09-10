@@ -1,2 +1,0 @@
-Go69KC1p5Ni
-SmartCarAPI-SmartCarAPI
